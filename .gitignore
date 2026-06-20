@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+output/
+input_words/*
+!input_words/.gitkeep
+
+_tmp_input_pdf/
+_tmp_input_pdf2/
+_tmp_gallery_inputs/
