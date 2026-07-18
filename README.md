@@ -1,5 +1,7 @@
 # doc-cascade
 
+![Document pages cascading across a dark blue background](assets/doc-cascade-hero.png)
+
 # Word / PDF 瀑布展开插图脚本
 
 这个脚本的目标不是做 PPT，而是把真实 Word / PDF 页面渲染成一张可直接插入汇报、网页或文档的最终插图。
